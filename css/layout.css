@@ -1,0 +1,458 @@
+/* =========================================================
+   LAYOUT.CSS
+   Mobile First Layout System
+========================================================= */
+
+/* ==========================================
+   RESET
+========================================== */
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ==========================================
+   HTML
+========================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ==========================================
+   BODY
+========================================== */
+
+body{
+
+    font-family:var(--font-family);
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================================
+   IMAGES
+========================================== */
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+/* ==========================================
+   LINKS
+========================================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ==========================================
+   LISTS
+========================================== */
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container{
+
+    width:min(92%, var(--container));
+
+    margin-inline:auto;
+
+}
+
+/* ==========================================
+   SECTION
+========================================== */
+
+.section{
+
+    padding-block:5rem;
+
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.section-heading{
+
+    text-align:center;
+
+    margin-bottom:3rem;
+
+}
+
+.section-heading h2{
+
+    font-size:var(--fs-500);
+
+    margin-top:.5rem;
+
+}
+
+.section-subtitle{
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+}
+
+.section-description{
+
+    max-width:700px;
+
+    margin:1rem auto 0;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.site-header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:var(--z-navbar);
+
+    background:var(--surface);
+
+}
+
+.site-header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    min-height:80px;
+
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.navbar .nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:2rem;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero{
+
+    min-height:90vh;
+
+    display:grid;
+
+    align-items:center;
+
+}
+
+.hero-grid{
+
+    display:grid;
+
+    gap:3rem;
+
+}
+
+.hero-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+    margin-top:2rem;
+
+}
+
+.hero-image{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+/* ==========================================
+   ABOUT
+========================================== */
+
+.about-grid{
+
+    display:grid;
+
+    gap:2rem;
+
+}
+
+/* ==========================================
+   STATS GRID
+========================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    gap:1.5rem;
+
+}
+
+/* ==========================================
+   SKILLS GRID
+========================================== */
+
+.skills-grid{
+
+    display:grid;
+
+    gap:2rem;
+
+}
+
+/* ==========================================
+   PROJECTS GRID
+========================================== */
+
+.projects-grid{
+
+    display:grid;
+
+    gap:2rem;
+
+}
+
+/* ==========================================
+   PROJECT FOOTER
+========================================== */
+
+.project-footer{
+
+    display:flex;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+    margin-top:1.5rem;
+
+}
+
+/* ==========================================
+   TECH STACK
+========================================== */
+
+.tech-stack{
+
+    display:flex;
+
+    gap:.75rem;
+
+    flex-wrap:wrap;
+
+    margin-top:1rem;
+
+}
+
+/* ==========================================
+   CTA
+========================================== */
+
+.cta-container{
+
+    display:grid;
+
+    gap:2rem;
+
+    text-align:center;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer-grid{
+
+    display:grid;
+
+    gap:2.5rem;
+
+}
+
+.footer-bottom{
+
+    margin-top:3rem;
+
+    text-align:center;
+
+}
+
+/* ==========================================
+   ADDRESS
+========================================== */
+
+address{
+
+    font-style:normal;
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(min-width:768px){
+
+    .hero-grid{
+
+        grid-template-columns:1fr 1fr;
+
+        align-items:center;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:2fr 1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* ==========================================
+   DESKTOP
+========================================== */
+
+@media(min-width:1024px){
+
+    .skills-grid{
+
+        grid-template-columns:repeat(4,1fr);
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:repeat(4,1fr);
+
+    }
+
+    .cta-container{
+
+        grid-template-columns:2fr 1fr;
+
+        align-items:center;
+
+        text-align:left;
+
+    }
+
+}

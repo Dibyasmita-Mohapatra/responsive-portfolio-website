@@ -1,0 +1,107 @@
+/* =========================================================
+   STYLE.CSS
+   Main Stylesheet
+   Author : Dibyasmita Mohapatra
+========================================================= */
+
+/* ==============================
+   IMPORT CSS FILES
+============================== */
+
+@import url("variables.css");
+
+@import url("layout.css");
+
+@import url("components.css");
+
+@import url("utilities.css");
+
+
+/* ==============================
+   GOOGLE FONT
+============================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+
+/* ==============================
+   GLOBAL
+============================== */
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    transition:
+        background .35s ease,
+        color .35s ease;
+
+}
+
+/* Smooth Theme Transition */
+
+*{
+
+    transition:
+
+        background-color .30s ease,
+
+        color .30s ease,
+
+        border-color .30s ease,
+
+        box-shadow .30s ease,
+
+        transform .30s ease;
+
+}
+
+/* Selection */
+
+::selection{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--surface);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* Anchor Offset */
+
+section{
+
+    scroll-margin-top:100px;
+
+}
